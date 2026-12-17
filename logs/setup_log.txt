@@ -1,0 +1,30 @@
+==== SaabProject setup четв 17.12.2026 г. 11:56:02,97 ====
+Folder: C:\Users\Galia\Desktop\SaabProject
+
+---- [1] Java ----
+JAVA_HOME=
+C:\Program Files\Common Files\Oracle\Java\javapath\java.exe
+C:\Program Files (x86)\Common Files\Oracle\Java\java8path\java.exe
+C:\Program Files\Common Files\Oracle\Java\javapath\javac.exe
+java version "27.0.1.1" 2026-11-17
+Java(TM) SE Runtime Environment (build 27.0.1.1+4-22)
+Java HotSpot(TM) 64-Bit Server VM (build 27.0.1.1+4-22, mixed mode, sharing)
+javac 27.0.1.1
+
+---- [2] mssql-jdbc driver ----
+ Volume in drive C has no label.
+ Volume Serial Number is 1AEC-2109
+
+ Directory of C:\Users\Galia\Desktop\SaabProject\lib
+
+17.12.2026 г.  11:45         1 585 245 mssql-jdbc-13.6.3.jre11.jar
+               1 File(s)      1 585 245 bytes
+               0 Dir(s)  45 187 117 056 bytes free
+
+---- [3] SQL Server services on this PC ----
+SERVICE_NAME: MSSQL$SQLEXPRESS 
+        STATE              : 1  STOPPED 
+SERVICE_NAME: SQLBrowser 
+        STATE              : 1  STOPPED 
+TCP port 1433 open on localhost:
+False
